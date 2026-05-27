@@ -1,0 +1,27 @@
+name: university_scraper
+description: Scrape APU people page and generate PDF
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_windows: ^0.4.0        # Edge WebView2 for Windows — no 403
+  http: ^1.2.0                   # downloading photos
+  html: ^0.15.4                  # HTML parser
+  pdf: ^3.10.8                   # PDF generation
+  path_provider: ^2.1.2          # save file
+  open_filex: ^4.3.4             # open the PDF
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
